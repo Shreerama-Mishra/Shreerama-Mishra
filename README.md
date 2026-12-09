@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shreerama-Mishra&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shreerama-Mishra&theme=tokyonight" height="165" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Shreerama-Mishra&hide_border=true&theme=tokyonight" height="165" alt="GitHub streak" />
 </p>
 
@@ -21,19 +21,15 @@
 
 ### 🛠️ Projects
 
-<p align="left">
-  <a href="https://github.com/Shreerama-Mishra/RainSimulator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreerama-Mishra&repo=RainSimulator&theme=tokyonight&hide_border=true" alt="RainSimulator" />
-  </a>
-  <a href="https://github.com/Shreerama-Mishra/CCC-Questions-For-Practice-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreerama-Mishra&repo=CCC-Questions-For-Practice-&theme=tokyonight&hide_border=true" alt="CCC practice" />
-  </a>
-</p>
+| Project | What it is |
+|---|---|
+| [🌧️ RainSimulator](https://github.com/Shreerama-Mishra/RainSimulator) | Interactive weather animation in Java Swing: falling rain, drifting clouds, lightning on click, adjustable rain speed and a live weather mood label |
+| [🧩 CCC Practice](https://github.com/Shreerama-Mishra/CCC-Questions-For-Practice-) | Python solutions to Canadian Computing Competition practice problems |
 
 ### 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreerama-Mishra&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shreerama-Mishra&theme=tokyonight" width="100%" alt="Contribution graph" />
 </p>
 
 ### 💼 Experience
